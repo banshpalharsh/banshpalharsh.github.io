@@ -2,5 +2,8 @@
 
 Developer website for Harsh Banshpal's Android apps on Google Play.
 
-- `app-ads.txt` — authorised ad sellers (Google AdMob) for all apps
-- `privacy/<app-name>/` — privacy policy for each app
+- `/` — home: apps, about, contact
+- `/privacy/` — privacy policy covering all apps (Google AdMob)
+- `/privacy/<app-name>/` — app-specific privacy details (added per app)
+- `/terms/` — terms of use
+- `/app-ads.txt` — authorised ad sellers (Google AdMob) for all apps
