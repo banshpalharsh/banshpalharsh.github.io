@@ -1,6 +1,6 @@
 # banshpalharsh.github.io
 
-Developer website for Harsh Banshpal's Android apps on Google Play.
+Website of Banshpal Labs (Harsh Banshpal) — Android apps on Google Play.
 
 - `/` — home: apps, about, contact
 - `/privacy/` — privacy policy covering all apps (Google AdMob)
